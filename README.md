@@ -1,24 +1,23 @@
-# VoraXTV - Premium IPTV France
+# VoraXTV
 
-VoraXTV is a premium IPTV service offering thousands of live TV channels, movies and TV series.
+VoraXTV is an IPTV service that provides access to live television channels, sports, movies, and TV series across a variety of supported devices.
 
 ## Features
 
-- Live TV
-- Sports Channels
-- French IPTV
+- Live TV channels
+- Sports channels
 - Movies
-- TV Series
-- 4K Streaming
-- Android TV
-- Firestick
-- Smart TV
+- TV series
+- 4K streaming (where available)
+- Compatible with:
+  - Android TV
+  - Amazon Fire TV / Firestick
+  - Smart TVs
 
-## Official Website
+## Website
 
 https://voraxtv.com
 
-Visit our website:
-https://voraxtv.com
+## Disclaimer
 
-Best IPTV France for live television, sports, movies and series.
+This repository is for informational purposes only. Users are responsible for ensuring they comply with all applicable laws and licensing requirements when accessing or distributing media content.
